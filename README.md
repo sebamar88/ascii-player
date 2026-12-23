@@ -1,4 +1,10 @@
+![ASCII Player](docs/banner.png)
+
 # ASCII Player
+
+[![Python 3.13](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Probado en Windows](https://img.shields.io/badge/probado_en-Windows-0078D4)](#instalación)
+[![Licencia: MITNC-1.0](https://img.shields.io/badge/licencia-MITNC--1.0-red)](LICENSE)
 
 Convierte videos en arte ASCII a todo color y en tiempo real. Cada frame se dibuja solo con caracteres de texto.
 
@@ -6,6 +12,10 @@ Convierte videos en arte ASCII a todo color y en tiempo real. Cada frame se dibu
 - Arma listas con carpetas, playlists o un archivo de texto.
 - Tiene sonido sincronizado, estilos de color y contornos.
 - Exporta el resultado a MP4.
+
+![Montañas nevadas bajo un cielo celeste, dibujadas con caracteres de colores](docs/captura.png)
+
+*Hecho con [Mountain Landscape With Snow](https://www.youtube.com/watch?v=PavYAOpVpJI), de Free HD videos - no copyright ([CC BY](https://creativecommons.org/licenses/by/3.0/)), convertido a ASCII.*
 
 ## Requisitos
 
