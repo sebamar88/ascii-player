@@ -171,4 +171,4 @@ Necesitan `ffmpeg` y `ffprobe`. Tardan alrededor de un minuto y se pueden correr
 
 ## Licencia
 
-[MITNC](LICENSE): podés usarlo, modificarlo y compartirlo gratis para fines no comerciales, si conservás el aviso de autoría. Para uso comercial, pedí permiso al autor.
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE): permisos como los de MIT, incluido el uso comercial, para todos excepto Anthropic, PBC y sus afiliadas. El texto original está en [the-shop/mitnc](https://github.com/the-shop/mitnc).
